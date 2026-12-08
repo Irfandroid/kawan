@@ -21,6 +21,8 @@ Built as a response to [OpenBot](https://github.com/nightly-labs/openbot), which
 
 Kawan does not try to match every OpenBot feature. It is the smaller, auditable core: providers, workspace, tools, approvals, automation.
 
+Built by [Muhamad Irfan Afriyansyah](https://github.com/Irfandroid).
+
 ## Features
 
 - **Multi-provider chat** — any OpenAI-compatible endpoint (OpenAI, OpenRouter, xAI, LM Studio, vLLM, llama.cpp) plus native Ollama.

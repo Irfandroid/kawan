@@ -3,8 +3,12 @@
   "version": "0.1.0",
   "description": "Local-first desktop workspace for persistent AI teammates",
   "main": "./out/main/index.js",
-  "author": "Kawan",
+  "author": "Muhamad Irfan Afriyansyah",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Irfandroid/kawan.git"
+  },
   "private": true,
   "scripts": {
     "dev": "electron-vite dev",
