@@ -1,0 +1,7 @@
+node_modules/
+out/
+release/
+e2e/.data*/
+e2e/shots/
+*.log
+.DS_Store
